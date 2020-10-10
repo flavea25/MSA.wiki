@@ -1,1 +1,0 @@
-Lazin Alexandra & Pela Flavia
